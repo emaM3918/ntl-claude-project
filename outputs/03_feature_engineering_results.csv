@@ -1,0 +1,28 @@
+korak,konfiguracija,macro_f1,std
+0. referenca,"Slučajni klasifikator (DummyClassifier, stratified)",0.22550325191236414,0.0005314430427337126
+0. referenca,"Baseline: značajke iz 2. faze (11 num. + one-hot, 33)",0.4297716915711831,0.005900744207163606
+3.1 ekstrakcija,Stilometrija: 11 značajki iz 2. faze,0.4307522578434481,0.005713147089526414
+3.1 ekstrakcija,Stilometrija: 11 + 13 novih (24),0.47936202688088486,0.023745258731018785
+3.1 ekstrakcija,"TF-IDF riječi (1-2), standardno",0.4147151273848861,0.011144593322967782
+3.1 ekstrakcija,TF-IDF riječi (1-2) + interpunkcija,0.45036940758072586,0.009426242548090737
+3.1 ekstrakcija,"TF-IDF znakova (2-5, char_wb)",0.4549009789282782,0.013782033739197992
+3.2 odabir,Stilometrija 24 + one-hot domain/task_type,0.4876689526143972,0.010565264379524143
+3.2 odabir,Stilometrija 24 bez apsolutne duljine (21),0.4768326913434076,0.01600696886488462
+3.2 odabir,Stilometrija 21 bez redundantnih (19),0.4732609431719686,0.019020469829962777
+3.2 odabir,TF-IDF znakova + chi2 (k = 1.000),0.36769579005013736,0.011518437329400815
+3.2 odabir,TF-IDF znakova + chi2 (k = 5.000),0.3923023506484904,0.016678057104293948
+3.2 odabir,TF-IDF znakova + chi2 (k = 20.000),0.4205211557114358,0.015570899076202028
+3.2 odabir,TF-IDF znakova + chi2 (k = 50.000),0.4463881576312384,0.013114551295904447
+3.3 redukcija,PCA stilometrije (2 komponente),0.31638847601228903,0.011937276402584216
+3.3 redukcija,PCA stilometrije (5 komponenti),0.4206687895344479,0.011309882448307202
+3.3 redukcija,PCA stilometrije (10 komponenti),0.4502717801418762,0.013625496086613648
+3.3 redukcija,PCA stilometrije (15 komponenti),0.46609528443741866,0.012336360291908726
+3.3 redukcija,TF-IDF znakova + TruncatedSVD (100 komponenti),0.3148409412452765,0.014027042990349757
+3.3 redukcija,TF-IDF znakova + TruncatedSVD (300 komponenti),0.37454488786645135,0.011277765396978954
+3.4 kombinacija,Kombinirano: TF-IDF riječi+interp. + stilometrija 19,0.5212646969711621,0.016024408436769246
+3.4 kombinacija,Kombinirano: TF-IDF znakova + stilometrija 19,0.5430932550014188,0.01573904481314992
+3.4 kombinacija,Kombinirano: TF-IDF riječi+interp. + znakova,0.487076614720365,0.009729943118497644
+3.4 kombinacija,Kombinirano: riječi+interp. + znakova + stilometrija 19,0.5539405913663662,0.013370534245749658
+3.4 kombinacija,Kombinirano: riječi+interp. + znakova + stilometrija 24,0.5585648438340689,0.02102170310091205
+3.4 kombinacija,"Kontrola: HistGradientBoosting, stilometrija 24",0.4851953923869905,0.006151457695236427
+3.4 kombinacija,"Kontrola: HistGradientBoosting, stilometrija 19",0.4728285205560458,0.018755238894326915
